@@ -142,13 +142,6 @@
         {
           "platform": "instagram",
           "handle": "kfc_italia",
-          "url": "https://www.instagram.com/p/DfXZNKHFJvN/",
-          "date": "2026-11-05T15:50:57+00:00",
-          "caption": "Una secchiata di Pollo! Il pi&ugrave; buono di tutti, al prezzo pi&ugrave; basso di sempre 🔥"
-        },
-        {
-          "platform": "instagram",
-          "handle": "kfc_italia",
           "url": "https://www.instagram.com/p/DfSGO78ALa7/",
           "date": "2026-11-03T14:29:01+00:00",
           "caption": "Pronti a kioskare"
@@ -243,6 +236,13 @@
           "url": "https://www.instagram.com/p/Dg-ZmnKjLue/",
           "date": "2026-12-15T15:56:19+00:00",
           "caption": "Alla fine conta il pensiero (non &egrave; vero)"
+        },
+        {
+          "platform": "instagram",
+          "handle": "kfc_italia",
+          "url": "https://www.instagram.com/p/DhDI90iCBqX/",
+          "date": "2026-12-17T12:06:48+00:00",
+          "caption": "Voi quanti Doom Burger avreste?"
         }
       ]
     },
